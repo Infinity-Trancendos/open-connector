@@ -30,24 +30,24 @@
   },
   "dependencies": {
     "@cfworker/json-schema": "^4.1.1",
-    "@hono/node-server": "^2.0.6",
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@hono/node-server": "^2.1.13",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "@scalar/hono-api-reference": "^0.11.7",
     "ali-oss": "^6.23.0",
-    "fast-xml-parser": "^5.9.3",
-    "hono": "^4.12.27",
-    "imapflow": "^1.4.6",
+    "fast-xml-parser": "^5.12.1",
+    "hono": "^4.13.28",
+    "imapflow": "^1.7.8",
     "jose": "^6.2.3",
-    "mailparser": "^3.9.14",
+    "mailparser": "^3.15.9",
     "mdast-util-from-markdown": "^2.0.3",
     "mdast-util-gfm": "^3.1.0",
     "mdast-util-to-markdown": "^2.1.2",
     "micromark-extension-gfm": "^3.0.0",
     "minisearch": "^7.2.0",
-    "nodemailer": "^9.0.3",
+    "nodemailer": "^11.1.0",
     "pino": "^10.3.1",
     "rss-parser": "^3.13.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@hyrious/configs": "^0.1.6",
@@ -60,8 +60,8 @@
     "oxlint": "^1.71.0",
     "pino-pretty": "^13.1.3",
     "typescript": "^7.0.2",
-    "vitest": "^4.1.9",
-    "wrangler": "^4.107.0"
+    "vitest": "^4.1.11",
+    "wrangler": "^4.177.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
